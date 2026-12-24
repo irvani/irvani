@@ -25,4 +25,4 @@ SwissChain Holding · Save Our Streams USA
 
 Python · Claude Code · Ollama · llama.cpp · Hermes Agent · MCP · Hugging Face · QLoRA · ESPHome · Home Assistant
 
-Open to building AI products with a team, in Atlanta or remote. Find me on [LinkedIn](https://www.linkedin.com/in/hadi1/).
+**Working with me.** I build AI models around a company's own processes and data. If you own a real estate, e-commerce or professional services firm and one job costs your team time every week, I start with one small project with a fixed price and a fixed end date. I am also open to a senior AI product or solutions role, in Atlanta or remote. Message me on [LinkedIn](https://www.linkedin.com/in/hadi1/).
